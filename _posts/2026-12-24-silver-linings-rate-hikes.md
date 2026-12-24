@@ -4,7 +4,7 @@ title: "Silver Linings Rate Hikes"
 date: 2026-12-24 12:00:00 -0500
 categories: economics
 tags: [finance, fed, inflation]
-excerpt: "The Fed raised rates over the President's objections. Why that's a relief, and why its independence matters for your wallet"
+excerpt: "I'm glad we're still doing the financial bare minimum"
 ---
 
 Two weeks ago, the [Fed raised the federal funds rate 25bps](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) (1/4 of a percentage point) to 4 - 4.25%.
