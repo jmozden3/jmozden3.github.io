@@ -20,7 +20,7 @@ Trump says there is no real inflation. The numbers disagree: [by most estimates]
 
 > "Economic activity is expanding at a strong pace...[but] Inflation remains elevated. Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal. The Committee will deliver price stability."
 
-Even though the data pointed toward a rate hike (the decision was unanimous 12-0, in fact), I'm still relieved. When Trump picked Kevin Warsh to replace Jerome Powell as Fed Chair, I worried he was getting a '[lackey](https://www.noahpinion.blog/p/worst-case-scenarios-and-endgames)' - someone that would do his bidding, even when it went against the betterment of the country. That could have meant the end of U.S. central bank independence. But this hasn't played out, at least not yet. 
+Even though the data pointed toward implementing a rate hike (the decision was unanimous 12-0, in fact), I'm still relieved *that's what we actually did*. When Trump picked Kevin Warsh to replace Jerome Powell as Fed Chair, I worried he was getting a '[lackey](https://www.noahpinion.blog/p/worst-case-scenarios-and-endgames)' - someone that would do his bidding, even when it went against the betterment of the country. That could have meant the end of U.S. central bank independence. But this hasn't played out, at least not yet. 
 
 Trump has been 'at war' with the Fed about interest rates across both his terms. During his first term, [he attacked the Fed for not reducing interest rates](https://www.wsj.com/articles/trump-says-fed-should-reduce-rates-to-zero-or-less-11568201306). This September, [he wanted them slashed to 1% or less](https://www.cnbc.com/2026/09/16/trump-fed-interest-rate-warsh.html).
 
@@ -140,7 +140,7 @@ Raising rates is a core component to battling inflation. It makes borrowing more
   </script>
 </figure>
 
-Our elections run on short-term cycles, so presidents and politicians will typically favor short-term goodness. An independent central bank can focus on *long-term* economic health and price stability, even when it hurts. But that only works if people believe no politician can stop the Fed from doing what is in the best interest overall. If people start believing the Fed takes orders from politicians, they stop trusting it to control prices. Businesses then raise prices to get ahead of inflation, lenders charge more on long-term loans like mortgages, and inflation gets much harder to bring down.
+Our elections run on short-term cycles, so presidents and politicians will typically hope they are in office during the 'good-times' when rates are low and spending is strong. That's why it's important that an independent central bank can focus on *long-term* economic health and price stability, even when it hurts. But that only works if people believe no politician can stop the Fed from doing what is in the best interest overall. If people start believing the Fed takes orders from politicians, they stop trusting it to control prices. Businesses then raise prices to get ahead of inflation, lenders charge more on long-term loans like mortgages, and inflation gets much harder to bring down.
 
 <figure class="fedviz" id="fedviz">
   <style>
