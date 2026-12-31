@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Salary Cap"
+title: "The MLB Salary Cap Lockout"
 date: 2026-12-31 12:00:00 -0500
 categories: sports
 tags: [sports, economics, baseball]
