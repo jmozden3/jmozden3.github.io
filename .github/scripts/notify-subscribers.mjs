@@ -114,6 +114,9 @@ async function createEmail(fm, url) {
     headers: {
       Authorization: `Token ${apiKey}`,
       "Content-Type": "application/json",
+      // Buttondown refuses live sends from an API key until it has confirmed once
+      // with this header; it is harmless on later requests.
+      "X-Buttondown-Live-Dangerously": "true",
     },
     body: JSON.stringify({
       subject: fm.title,
