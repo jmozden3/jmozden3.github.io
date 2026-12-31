@@ -21,17 +21,7 @@ layout: default
             <h1 class="post-title">{{ page.title }}</h1>
             
             <div class="post-info">
-                {%- comment -%} Read time counts prose only: <figure>, <style> and <script> blocks are stripped first. Set read_time (minutes) in front matter to override. {%- endcomment -%}
-                {%- assign rt_text = content -%}
-                {%- assign rt_tags = "figure,style,script" | split: "," -%}
-                {%- for rt_tag in rt_tags -%}
-                    {%- assign rt_open = "<" | append: rt_tag -%}
-                    {%- assign rt_close = "</" | append: rt_tag | append: ">" -%}
-                    {%- assign rt_chunks = rt_text | split: rt_open -%}
-                    {%- capture rt_text -%}{%- for c in rt_chunks -%}{%- if forloop.first -%}{{ c }}{%- else -%}{%- assign rt_rest = c | split: rt_close -%}{{ rt_rest[1] }}{%- endif -%}{%- endfor -%}{%- endcapture -%}
-                {%- endfor -%}
-                {%- assign rt_minutes = rt_text | strip_html | number_of_words | divided_by: 200 | plus: 1 -%}
-                <span class="read-time">{{ page.read_time | default: rt_minutes }} min read</span>
+                <span class="read-time">{% include read-time.html content=content override=page.read_time %} min read</span>
                 {% if page.tags %}
                     <div class="post-tags">
                         {% for tag in page.tags %}

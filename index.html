@@ -128,7 +128,7 @@ title: Welcome
                     </div>
                     <div class="post-meta">
                         <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %d, %Y" }}</time>
-                        <span class="read-time">{{ post.content | number_of_words | divided_by: 200 | plus: 1 }} min read</span>
+                        <span class="read-time">{% include read-time.html content=post.content override=post.read_time %} min read</span>
                     </div>
                     <p class="post-excerpt">{{ post.excerpt | strip_html | truncatewords: 25 }}</p>
                     <a href="{{ post.url | relative_url }}" class="read-more">Read More →</a>

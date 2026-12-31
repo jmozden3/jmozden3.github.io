@@ -1,0 +1,16 @@
+{%- comment -%}
+  Standard read time for a post, in minutes. Counts prose only at 200 words per minute:
+  <figure>, <style> and <script> blocks are stripped first. A post can override the result
+  with read_time (minutes) in its front matter.
+  Usage: {% include read-time.html content=post.content override=post.read_time %}
+{%- endcomment -%}
+{%- assign rt_text = include.content -%}
+{%- assign rt_tags = "figure,style,script" | split: "," -%}
+{%- for rt_tag in rt_tags -%}
+    {%- assign rt_open = "<" | append: rt_tag -%}
+    {%- assign rt_close = "</" | append: rt_tag | append: ">" -%}
+    {%- assign rt_chunks = rt_text | split: rt_open -%}
+    {%- capture rt_text -%}{%- for c in rt_chunks -%}{%- if forloop.first -%}{{ c }}{%- else -%}{%- assign rt_rest = c | split: rt_close -%}{{ rt_rest[1] }}{%- endif -%}{%- endfor -%}{%- endcapture -%}
+{%- endfor -%}
+{%- assign rt_minutes = rt_text | strip_html | number_of_words | divided_by: 200 | plus: 1 -%}
+{{- include.override | default: rt_minutes -}}
